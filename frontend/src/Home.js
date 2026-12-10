@@ -25,10 +25,10 @@ export function Home(){
     return(
         <>
      
-    <div class="menu">
+    <div className="menu">
         <ul>
-            <li class="profile">
-                <div class="img-row">
+            <li className="profile">
+                <div className="img-row">
                 <img src="/icon.png" alt="profile" />
 
                 </div>
@@ -70,58 +70,63 @@ export function Home(){
                  </a>
             </li>
             <li>
-           <a href="#" onClick={handleLogout}>
+           <a href="#" onClick={(event) => {
+            event.preventDefault();
+            handleLogout();
+
+           }}>
            <img src="/switch.png" alt="log out" />
            <p>Log Out</p>
-            </a>
-             </li>
-            
-        </ul>
-        </div>
+           </a>
+           </li>
+           </ul>
+           </div>
+           
+
      
-     <div class="content">
-        <div class="title-info">
+     <div className="content">
+        <div className="title-info">
             <p>Dashbord</p>
-            <i class="fa-solid fa-bars"></i>
+            <i className="fa-solid fa-bars"></i>
         </div>
-         <div class="data-info">
-            <div class="row">
-                <i class="fas fa-signal-bars "></i>
-                <i class="fa-solid fa-signal" style={{color: 'rgb(34, 187, 20)'}}  ></i> 
-                <div class="data">
+         <div className="data-info">
+            <div className="row">
+                <i className="fas fa-signal-bars "></i>
+                <i className="fa-solid fa-signal" style={{color: 'rgb(34, 187, 20)'}}  ></i> 
+                <div className="data">
                    <p>Sensors</p>
                  </div>
             </div>
-            <div class="row">
-                <i class="fa-solid fa-clock-rotate-left"  style={{color: 'rgb(219, 98, 17)'}} ></i>
-                <div class="data">
+            <div className="row">
+                <i className="fa-solid fa-clock-rotate-left"  style={{color: 'rgb(219, 98, 17)'}} ></i>
+                <div className="data">
                     <p class = "cart-title">Yesterday visits</p>
                     <p></p>
              </div>
             </div>
-            <div class="row">
-                <i class="fas fa-users"  style={{color: 'gray'}} ></i>
-                <div class="data">
+            <div className="row">
+                <i className="fas fa-users"  style={{color: 'gray'}} ></i>
+                <div className="data">
                     <p>Visitors today</p>
                 </div>
             </div>
-            <div class="row">
-                <i class="fas fa-feather"  style={{color: 'lightgreen'}}></i>
-                <div class="data">
+            <div className="row">
+                <i className="fas fa-feather"  style={{color: 'lightgreen'}}></i>
+                <div className="data">
                     <p>Total visits</p>
                </div>
             </div>
             </div>
-        <div class="row mt-4">
-        <div class="col-md-12"> 
+        <div className="row mt-4">
+        <div className="col-md-12"> 
             <div >
-                <div class="title-info">
-                    <p class="title" style={{color: 'rgb(240, 86, 86)'}} >Live</p>
+                <div className="title-info">
+                    <p className="title" style={{color: 'rgb(240, 86, 86)'}} >Live</p>
                 
                 </div>
             </div>
             
-            <div class="phone-container">
+            <div className="phone-container">
                 <audio style={{"visibility":"hidden", "position":"absolute"}}
         controls
         src="./alert.mp3" // Replace with your audio file path
@@ -134,9 +139,9 @@ export function Home(){
 
 </style>
 
-<div class="chart" id="chart">
+<div className="chart" id="chart">
   <div className={"animate-threshold-line threshold-line"} id="threshold-line"></div>
-  <div class="threshold-line2"></div>
+  <div className="threshold-line2"></div>
 </div>
 
                     <canvas id="lineChart" width="500" height="300"></canvas>
@@ -146,9 +151,9 @@ export function Home(){
     </div>
     </div>
 
-      <div class="title-info">
+      <div className="title-info">
             <p>Product</p>
-            <i class="fas fa-table"></i>
+            <i className="fas fa-table"></i>
         </div>
 
         <div className='table-container'>
@@ -166,30 +171,30 @@ export function Home(){
             <tbody>
                 <tr>
                     <td>Samsung</td>
-                    <td><span class="Active">Active</span></td>
-                    <td><span class="Time">08:41 AM</span></td>
-                    <td><span class="Date">2023-09-09</span></td>
-                    <td><span class="Signal">weak</span></td>
-                    <td><span class="Frequency">MHz</span></td>
+                    <td><span className="Active">Active</span></td>
+                    <td><span className="Time">08:41 AM</span></td>
+                    <td><span className="Date">2023-09-09</span></td>
+                    <td><span className="Signal">weak</span></td>
+                    <td><span className="Frequency">MHz</span></td>
                 </tr>
 
                 <tr>
                     <td>Samsung</td>
-                    <td><span class="Active">Active</span></td>
-                    <td><span class="Time">09:55 AM</span></td>
-                    <td><span class="Date">2023-09-09</span></td>
-                    <td><span class="Signal">Weak</span></td>
-                    <td><span class="Frequency">MHz</span></td>
+                    <td><span className="Active">Active</span></td>
+                    <td><span className="Time">09:55 AM</span></td>
+                    <td><span className="Date">2023-09-09</span></td>
+                    <td><span className="Signal">Weak</span></td>
+                    <td><span className="Frequency">MHz</span></td>
                 </tr>
 
 
                 <tr>
                     <td>Iphone(89)</td>
-                    <td><span class="Active">Active</span></td>
-                    <td><span class="Time">13:07 PM</span></td>
-                    <td><span class="Date">2023-09-09</span></td>
-                    <td><span class="Signal">Weak</span></td>
-                    <td><span class="Frequency">MHz</span></td>
+                    <td><span className="Active">Active</span></td>
+                    <td><span className="Time">13:07 PM</span></td>
+                    <td><span className="Date">2023-09-09</span></td>
+                    <td><span className="Signal">Weak</span></td>
+                    <td><span className="Frequency">MHz</span></td>
                 </tr>
             </tbody>
         </table>

@@ -4,6 +4,11 @@ import axios from 'axios';
 import './Auth.css';
 
 function Login() {
+
+
+
+
+  
   const [values, setValues] = useState({
     email: '',
     password: ''
@@ -45,6 +50,8 @@ function Login() {
   };
 
   return (
+
+
     <div className="auth-page">
       <div className="auth-layout">
 
@@ -69,7 +76,7 @@ function Login() {
               </svg>
             </div>
 
-            <h1>Welcome back</h1>
+            <h1>Welcome </h1>
             <p className="auth-subtitle">
               Sign in to continue to Spectrum Guard
             </p>
@@ -115,7 +122,7 @@ function Login() {
                 disabled={loading}
               >
                 {loading ? 'Signing in...' : 'Log in'}
-                {!loading && <span aria-hidden="true"> →</span>}
+                {!loading && <span aria-hidden="true"> </span>}
               </button>
             </form>
 
@@ -134,7 +141,12 @@ function Login() {
 
       </div>
     </div>
+
+   
+
   );
+
+
 }
 
 export default Login;

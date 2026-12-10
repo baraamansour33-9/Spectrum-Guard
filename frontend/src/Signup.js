@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import axios from 'axios';
 import './Auth.css';
 
-const ACTIONS = {/
+const ACTIONS = {
   SET_NAME: 'SET_NAME',
   SET_EMAIL: 'SET_EMAIL',
   SET_PASSWORD: 'SET_PASSWORD',
@@ -171,7 +171,7 @@ function Signup() {
                 disabled={loading}
               >
                 {loading ? 'Creating account...' : 'Create account'}
-                {!loading && <span aria-hidden="true"> →</span>}
+                {!loading && <span aria-hidden="true"> </span>}
               </button>
             </form>
 
